@@ -157,7 +157,7 @@ figcaption {
 
 #top-drawer {
     width: 300px;
-    height: 185px;
+    height: fit-content;
     left: 80px;
     top: -24px;
     padding-top: 30px;
@@ -169,7 +169,7 @@ figcaption {
 
 #left-drawer {
     width: 220px;
-    height: 210px;
+    height: fit-content;
     left: -24px;
     top: 25px;
     padding-left: 30px;
